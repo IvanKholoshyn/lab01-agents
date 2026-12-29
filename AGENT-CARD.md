@@ -7,7 +7,7 @@
 - Дата: 29.12.2026
 - Автор: Холошин Іван Андрійович, група ПЗПІ-23-2, e-mail ivan.kholoshyn@nure.ua
 - Ліцензія: MIT
-- Посилання на архів: <посилання на Google Диску>
+- Посилання на архів: https://drive.google.com/file/d/1BYv0h3UfGrzmb4SsciGbU9ePFOUN6LVk/view?usp=sharing
 
 ## 2. Призначення
 
